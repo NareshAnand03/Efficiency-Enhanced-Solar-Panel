@@ -105,15 +105,15 @@ This repository contains the project report, system architecture diagram, and MA
 
 | File | Description |
 | :--- | :--- |
-| `EE-solar panel.docx` | Complete project report covering methodology, design, and performance analysis |
-| `block-diagram.png` | System block diagram showing cooling, scheduled cleaning, MPPT, and IoT monitoring |
-| `EE_solar_panel.m` | Main MATLAB script modeling solar panel parameters, efficiency losses, and power output comparison |
-| `simulink_model.m` | Supporting MATLAB script to initialize parameters and run the Simulink simulation |
-| `Efficiency_Enhanced_Solar_Panel.slx` | Simulink model simulating the smart solar panel enhancement system |
-| `result.png` | MATLAB simulation output plot comparing solar panel performance |
-| `simulink result.png` | Simulink model output waveforms and power comparison |
-| `matlab output.fig` | Interactive MATLAB figure file for the simulation output |
-| `comparison.fig` | Interactive MATLAB figure file comparing conventional vs. enhanced panel output |
+| [`EE-solar panel.docx`](EE-solar%20panel.docx) | Complete project report covering methodology, design, and performance analysis |
+| [`block-diagram.png`](block-diagram.png) | System block diagram showing cooling, scheduled cleaning, MPPT, and IoT monitoring |
+| [`EE_solar_panel.m`](EE_solar_panel.m) | Main MATLAB script modeling solar panel parameters, efficiency losses, and power output comparison |
+| [`simulink_model.m`](simulink_model.m) | Supporting MATLAB script to initialize parameters and run the Simulink simulation |
+| [`Efficiency_Enhanced_Solar_Panel.slx`](Efficiency_Enhanced_Solar_Panel.slx) | Simulink model simulating the smart solar panel enhancement system |
+| [`result.png`](result.png) | MATLAB simulation output plot comparing solar panel performance |
+| [`simulink result.png`](simulink%20result.png) | Simulink model output waveforms and power comparison |
+| [`matlab output.fig`](matlab%20output.fig) | Interactive MATLAB figure file for the simulation output |
+| [`comparison.fig`](comparison.fig) | Interactive MATLAB figure file comparing conventional vs. enhanced panel output |
 
 ### How to Run the Simulation
 1. Clone or download this repository and open MATLAB.
