@@ -98,6 +98,7 @@ The document estimates that a conventional 200 W panel delivering around 160 W i
 - Efficient power extraction
 - Real-time performance monitoring
 - Affordable and scalable design
+
 ## Repository Files & Simulation
 
 This repository contains the project report, system architecture diagram, and MATLAB/Simulink simulation files:
@@ -114,6 +115,15 @@ This repository contains the project report, system architecture diagram, and MA
 1. Clone or download this repository and open MATLAB.
 2. Set your MATLAB Current Folder to the repository directory.
 3. Run `EE_solar_panel.m` or `simulink_model.m` in the MATLAB Command Window, or open `Efficiency_Enhanced_Solar_Panel.slx` in Simulink and click **Run**.
+
+## Simulation Results
+
+### MATLAB Simulation Output
+![MATLAB Simulation Result](result.png)
+
+### Simulink Simulation Output
+![Simulink Simulation Result](simulink%20result.png)
+
 ## Conclusion
 
 The Smart Solar Panel Enhancement System improves solar panel performance by combining passive thermal management, scheduled cleaning, intelligent MPPT, and real-time monitoring.
