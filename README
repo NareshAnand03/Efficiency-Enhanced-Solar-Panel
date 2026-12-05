@@ -24,7 +24,7 @@ This project proposes a simple, affordable, and practical solution to minimize t
 3. Improve power extraction using MPPT.
 4. Monitor voltage, current, temperature, and power in real time.
 5. Improve overall solar panel performance at an affordable cost.
-
+![System Block Diagram](block-diagram.png)
 ## Proposed Methodology
 
 ### 1. Passive Thermal Management
